@@ -1,5 +1,6 @@
 # **Relatório do Projeto - Calculadora JavaFX**
-![Icon](https://drive.google.com/file/d/1KAPAvG3WJgHSAsQk-9epPyoznxBBfUp3/view?usp=sharing)
+> ![Icon](https://github.com/joseldsn/CalculadoraPOO2-Java_Trabalho-Final/blob/main/img/FlatIcon_Calculator.png)
+> ![Interface Gráfica_JavaFX](https://github.com/joseldsn/CalculadoraPOO2-Java_Trabalho-Final/blob/main/img/Interface%20Gr%C3%A1fica_Calculadora.png)
 ## **1. Introdução**
 ### **1.1 O Sistema e sua Funcionalidade**
 O sistema desenvolvido é uma calculadora JavaFX que permite aos usuários realizar operações matemáticas básicas, como adição, subtração, multiplicação, divisão e operações unárias, como calcular o quadrado de um número e a raiz quadrada. A calculadora oferece uma interface gráfica amigável que permite aos usuários inserir números, escolher operadores e ver o resultado das operações em tempo real.
