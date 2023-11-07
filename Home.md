@@ -11,6 +11,7 @@ A motivação para o desenvolvimento deste software foi criar uma aplicação qu
 ## **2. Padrões de Projeto**
 ### **2.1 Adapter Pattern**
 O padrão Adapter foi aplicado na classe UnaryOperationAdapter. Esta classe atua como um adaptador para operações unárias, permitindo que operações unárias sejam usadas no contexto de operações binárias. Aqui está um trecho de código que ilustra o uso desse padrão:
+
 `public class UnaryOperationAdapter implements Operation {
     private final UnaryOperation unaryOperation;
 
@@ -30,6 +31,7 @@ O padrão Adapter foi aplicado na classe UnaryOperationAdapter. Esta classe atua
 O Factory Pattern foi aplicado na classe OperationFactory. Nesta classe, o Factory Pattern é utilizado para criar instâncias de diferentes tipos de operações matemáticas com base no operador fornecido. Isso promove a criação de objetos sem a necessidade de especificar a classe exata do objeto que será criado, tornando o código mais flexível e reutilizável.
 
 Aqui está um trecho de código que ilustra o uso desse padrão:
+
 `public class OperationFactory {
     private final Map<String, Operation> operations;
 
