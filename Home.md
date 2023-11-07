@@ -6,7 +6,7 @@
 O sistema desenvolvido é uma calculadora JavaFX que permite aos usuários realizar operações matemáticas básicas, como adição, subtração, multiplicação, divisão e operações unárias, como calcular o quadrado de um número e a raiz quadrada. A calculadora oferece uma interface gráfica amigável que permite aos usuários inserir números, escolher operadores e ver o resultado das operações em tempo real.
 
 ### **1.2 Motivação**
-A motivação para o desenvolvimento deste software foi criar uma aplicação que demonstrasse a aplicação de conceitos de Programação Orientada a Objetos, princípios de design e padrões de projeto. A escolha de uma calculadora como projeto permitiu a aplicação prática desses conceitos de maneira clara e significativa. Além disso, o projeto proporcionou a oportunidade de aprender a criar uma interface gráfica usando JavaFX e explorar o uso de padrões de projeto comuns.
+A motivação para o desenvolvimento deste software foi criar uma aplicação que demonstrasse a aplicação de conceitos de Programação Orientada a Objetos, princípios de design e padrões de projeto. A escolha de uma calculadora como projeto permitiu a aplicação prática desses conceitos de maneira clara e significativa. Além disso, o projeto proporcionou a oportunidade de aprender a criar uma interface gráfica usando JavaFX e explorar o uso de padrões de projetos comuns.
 
 ## **2. Padrões de Projeto**
 ### **2.1 Adapter Pattern**
@@ -75,7 +75,7 @@ O Princípio de Inversão de Dependência (DIP) é aplicado na classe Calculator
 
 ### **4. Framework (Opcional)**
 
-Embora tenhamos optado por não incorporar um framework específico em nosso projeto, é importante destacar que utilizamos a biblioteca JavaFX para a criação da interface gráfica. Embora JavaFX seja uma biblioteca gráfica e não um framework completo, possui semelhanças com um framework em vários aspectos.
+Embora tenha optado por não incorporar um framework específico no projeto, é importante destacar que utilizamos a biblioteca JavaFX para a criação da interface gráfica. Embora JavaFX seja uma biblioteca gráfica e não um framework completo, possui semelhanças com um framework em vários aspectos.
 
 Aqui estão algumas semelhanças entre o uso de JavaFX e o uso de um framework:
 
@@ -89,7 +89,7 @@ Embora não seja um framework no sentido tradicional, JavaFX desempenha um papel
 
 ### **5. Conclusão**
 
-Durante o desenvolvimento deste projeto, aprendemos várias lições valiosas relacionadas a boas práticas de projeto de software. Alguns dos principais aprendizados incluem:
+Durante o desenvolvimento deste projeto, aprendi várias lições valiosas relacionadas a boas práticas de projeto de software. Alguns dos principais aprendizados incluem:
 A importância de aplicar princípios de design, como o Princípio de Responsabilidade Única (SRP), Princípio de Aberto/Fechado (OCP) e Princípio de Inversão de Dependência (DIP), para criar um código mais organizado, flexível e de fácil manutenção.
 
 A compreensão de como os padrões de projeto, como o Adapter e Factory, podem ser aplicados para resolver problemas comuns de design de software.
@@ -98,5 +98,5 @@ A experiência prática de criar uma interface gráfica usando JavaFX e integrá
 
 A valorização da documentação e da clareza do código, tornando-o mais legível e compreensível.
 
--------------------------------
-_**José Luzia da Silva Neto - UFU**_
+# **6. Autores**
+• _**José Luzia da Silva Neto - UFU**_
