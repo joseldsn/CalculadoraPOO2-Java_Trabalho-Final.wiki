@@ -99,4 +99,4 @@ A experiência prática de criar uma interface gráfica usando JavaFX e integrá
 A valorização da documentação e da clareza do código, tornando-o mais legível e compreensível.
 
 -------------------------------
-José Luzia da Silva Neto - UFU
+_**José Luzia da Silva Neto - UFU**_
